@@ -1,4 +1,4 @@
-## Janhavi Pandey -BE CSE '29
+## Janhavi Pandey
 
 <!--
 **Janhavi-Pandey/Janhavi-Pandey** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
